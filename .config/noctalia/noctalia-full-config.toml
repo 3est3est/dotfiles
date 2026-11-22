@@ -1,4 +1,5 @@
 [accessibility]
+font_scale = 1.0
 high_contrast = false
 ui_scale = 1.25
 
@@ -20,7 +21,89 @@ enabled = true
 tint_intensity = 0.30000001192092896
 
 [bar]
-order = [ "default" ]
+order = [ "default", "bar_2" ]
+
+    [bar.bar_2]
+    auto_hide = false
+    auto_hide_delay_ms = 0
+    auto_hide_reserve_space = false
+    background_opacity = 0.89999997615814209
+    border = "outline_variant"
+    border_width = 0.0
+    capsule = true
+    capsule_border_width = 1.0
+    capsule_fill = "surface"
+    capsule_opacity = 1.0
+    capsule_padding = 6.0
+    capsule_thickness = 0.75999999046325684
+    center = [ "clock", "date", "weather" ]
+    compositor_blur = true
+    concave_edge_corners = false
+    contact_shadow = false
+    enabled = true
+    end = [ "audio_visualizer", "tray", "group:g4", "group:g3", "battery", "keyboard_layout", "session" ]
+    font_family = "JetBrainsMono NF"
+    font_scale = 1.0
+    font_weight = 500
+    hover_highlight = true
+    icon_color = "primary"
+    layer = "top"
+    margin_edge = 0
+    margin_ends = 0
+    margin_opposite_edge = 0
+    padding = 8
+    panel_overlap = 1
+    position = "top"
+    radius = 0
+    radius_bottom_left = 0
+    radius_bottom_right = 0
+    radius_top_left = 0
+    radius_top_right = 0
+    reserve_space = true
+    scale = 1.0
+    shadow = true
+    show_on_workspace_switch = true
+    show_tooltip = true
+    smart_auto_hide = false
+    start = [ "group:g1", "workspaces", "temp", "cpu", "ram", "active_window" ]
+    thickness = 34
+    widget_spacing = 4
+
+        [bar.bar_2.dead_zone]
+        click_through = false
+
+        [[bar.bar_2.capsule_group]]
+        accordion = true
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface"
+        id = "g1"
+        members = [ "launcher", "wallpaper", "mirror_2" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.bar_2.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface"
+        id = "g3"
+        members = [ "network", "bluetooth", "volume", "brightness" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.bar_2.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface"
+        id = "g4"
+        members = [ "notifications", "clipboard" ]
+        opacity = 1.0
+        padding = 6.0
 
     [bar.default]
     auto_hide = false
@@ -32,26 +115,16 @@ order = [ "default" ]
     capsule = true
     capsule_border_width = 1.0
     capsule_fill = "shadow"
-    capsule_opacity = 0.89999997615814209
+    capsule_opacity = 1.0
     capsule_padding = 6.0
     capsule_radius = 8.0
     capsule_thickness = 0.75999999046325684
-    center = [ "group:g2", "weather" ]
+    center = [ "group:g2", "spacer_2", "weather" ]
     compositor_blur = false
     concave_edge_corners = true
     contact_shadow = false
-    enabled = true
-    end = [
-        "audio_visualizer",
-        "tray",
-        "notifications",
-        "clipboard",
-        "group:g1",
-        "group:g3",
-        "battery",
-        "keyboard_layout",
-        "session"
-    ]
+    enabled = false
+    end = [ "audio_visualizer", "tray", "group:g5", "group:g3", "battery", "keyboard_layout", "session" ]
     font_scale = 1.0
     font_weight = 500
     hover_highlight = true
@@ -111,8 +184,8 @@ order = [ "default" ]
         border_width = 1.0
         enabled = true
         fill = "shadow"
-        id = "g1"
-        members = [ "network", "bluetooth" ]
+        id = "g3"
+        members = [ "network", "bluetooth", "volume", "brightness" ]
         opacity = 1.0
         padding = 6.0
         radius = 8.0
@@ -123,9 +196,9 @@ order = [ "default" ]
         border_width = 1.0
         enabled = true
         fill = "shadow"
-        id = "g3"
-        members = [ "volume", "brightness" ]
-        opacity = 1.0
+        id = "g5"
+        members = [ "notifications", "clipboard" ]
+        opacity = 0.89999997615814209
         padding = 6.0
         radius = 8.0
 
@@ -552,7 +625,7 @@ scale = 1.0
 panel_placement = "floating"
 
 [plugin_settings."elijaharch/wl-screen-mirror"]
-controls_placement = "floating"
+controls_placement = "attached"
 
 [plugins]
 auto_update = "all"
@@ -590,7 +663,7 @@ input_borders = true
 launch_apps_as_systemd_services = false
 launch_apps_custom_command = ""
 niri_overview_close_on_launch_enabled = false
-niri_overview_type_to_launch_enabled = false
+niri_overview_type_to_launch_enabled = true
 offline_mode = false
 password_style = "random"
 polkit_agent = false
@@ -680,7 +753,7 @@ umbriel_overview_type_to_launch_enabled = false
     borders = true
     clipboard_placement = "floating"
     clipboard_position = "center"
-    control_center_placement = "floating"
+    control_center_placement = "attached"
     control_center_position = "auto"
     floating_layer = "overlay"
     floating_offset = 8
@@ -698,7 +771,7 @@ umbriel_overview_type_to_launch_enabled = false
     session_position = "center"
     shadow = true
     transparency_mode = "soft"
-    wallpaper_placement = "floating"
+    wallpaper_placement = "attached"
     wallpaper_position = "auto"
     wallpaper_show_names = true
 
@@ -854,16 +927,16 @@ swap_pct_activity_threshold = 20.0
 swap_pct_critical_threshold = 80.0
 
 [theme]
-builtin = "Catppuccin"
-community_palette = "Solarized Osaka"
+builtin = "Gruvbox"
+community_palette = "Everforest Material"
 custom_palette = "wallhaven-7j1o3v-rb"
 mode = "dark"
 pure_black_dark = true
 shell_mode = "follow"
-source = "custom"
+source = "community"
 sync_color_scheme = true
 terminal_colors = "palette"
-wallpaper_scheme = "m3-rainbow"
+wallpaper_scheme = "m3-monochrome"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "btop", "cava", "gtk3", "gtk4", "niri" ]
@@ -911,8 +984,12 @@ mirrored = false
 show_when_idle = false
 type = "audio_visualizer"
 
+[widget.bluetooth]
+hide_when_adapter_off = true
+type = "bluetooth"
+
 [widget.brightness]
-show_label = true
+show_label = false
 type = "brightness"
 
 [widget.clipboard]
@@ -924,10 +1001,11 @@ color = "on_surface"
 type = "clock"
 
 [widget.clock_icon]
-glyph = "calendar-clock"
+glyph = "clock-24"
 type = "custom_button"
 
 [widget.cpu]
+label_min_width = 1
 stat = "cpu_usage"
 type = "sysmon"
 visualization = "none"
@@ -957,6 +1035,7 @@ type = "keyboard_layout"
 [widget.launcher]
 custom_image = "/usr/share/icons/arch-linux.svg"
 custom_image_colorize = true
+icon_color = "on_surface"
 type = "launcher"
 
 [widget.lock_keys]
@@ -976,6 +1055,9 @@ title_scroll = "none"
 type = "media"
 
 [widget.mirror]
+type = "elijaharch/wl-screen-mirror:mirror"
+
+[widget.mirror_2]
 type = "elijaharch/wl-screen-mirror:mirror"
 
 [widget.network]
@@ -1003,6 +1085,11 @@ visualization = "none"
 interactive = false
 type = "spacer"
 
+[widget.spacer_2]
+anchor = true
+length = 6
+type = "spacer"
+
 [widget.sysmon]
 stat = "disk_used"
 type = "sysmon"
@@ -1015,7 +1102,7 @@ visualization = "none"
 
 [widget.volume]
 mute_color = "primary"
-show_label = true
+show_label = false
 type = "volume"
 
 [widget.weather]
