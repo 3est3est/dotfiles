@@ -1,5 +1,6 @@
 
 {
+  "terminal.integrated.enableImages": true,
   "editor.cursorBlinking": "smooth",
   "editor.cursorSmoothCaretAnimation": "on",
   "explorer.compactFolders": false,
@@ -36,7 +37,6 @@
   "[html]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
-  "files.autoSave": "afterDelay",
   "[jsonc]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
@@ -83,9 +83,6 @@
     "android"
   ],
   "editor.guides.bracketPairs": true,
-  "bracket-pair-colorizer-2.forceIterationColorCycle": true,
-  "bracket-pair-colorizer-2.forceUniqueOpeningColor": true,
-  "bracket-pair-colorizer-2.highlightActiveScope": true,
   "editor.guides.highlightActiveBracketPair": false,
   "window.commandCenter": false,
   "window.menuBarVisibility": "hidden",
@@ -98,5 +95,10 @@
     "scminput": false,
     "dart": false
   },
-  "workbench.colorTheme": "Fleet",
+  "git.path": "/home/naruebet/.pixi/bin/git",
+  "terminal.integrated.windowsUseConptyDll": true,
+  "window.customMenuBarAltFocus": false,
+  "workbench.colorTheme": "Sphere",
+  "workbench.colorCustomizations": {},
+  "vscode_vibrancy.opacity": -0.1,
 }
