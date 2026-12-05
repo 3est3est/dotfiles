@@ -25,7 +25,7 @@ layer-rule {
   match namespace="^noctalia-bar-[^\"]+$"
 
   background-effect {
-      blur true
+      blur false
       xray false
     }
 }

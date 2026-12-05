@@ -98,7 +98,7 @@
   "git.path": "/home/naruebet/.pixi/bin/git",
   "terminal.integrated.windowsUseConptyDll": true,
   "window.customMenuBarAltFocus": false,
-  "workbench.colorTheme": "Sphere",
   "workbench.colorCustomizations": {},
   "vscode_vibrancy.opacity": -0.1,
+  "workbench.colorTheme": "Fleet Dark",
 }
