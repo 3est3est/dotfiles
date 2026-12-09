@@ -1,5 +1,8 @@
 
 {
+  "cursor_animation": {
+    "enabled": true
+  },
   "agent_buffer_font_size": 17.0,
   "focus_follows_mouse": {
     "enabled": false
@@ -102,7 +105,7 @@
   "theme": {
     "mode": "dark",
     "light": "Everforest Light Soft (blur)",
-    "dark": "One Dark Pro Glass"
+    "dark": "Catppuccin Espresso (Blur)"
   },
   "lsp_document_colors": "background"
 }
