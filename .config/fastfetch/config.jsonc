@@ -11,69 +11,76 @@
     "color": {
       "1": "36",
       "2": "36"
-    },
+    }
   },
   "display": {
-  "separator": " ",
+    "separator": " ",
+    "key": {
+      "width": 14
+    }
   },
   "modules": [
     {
-      "key": " {#title}",
+      "key": " ",
       "type": "title",
-      "format": "{#36}{user-name}{#37}@{#36}{host-name}"
+      "format": "  {#36}{user-name}{#37}@{#36}{host-name}"
     },
     {
-      "key": " {#36}   ",
+      "key": " {#36}  OS",
       "type": "os",
       "format": "{2}"
     },
     {
-      "key": " {#36}   ",
+      "key": " {#36}  Kernel",
       "type": "kernel"
     },
     {
-      "key": " {#36} 󰌢  ",
-      "type": "host",
+      "key": " {#36} 󰌢 Device",
+      "type": "host"
     },
     {
-      "key": " {#36} 󰏖  ",
+      "key": " {#36} 󰏖 Packages",
       "type": "packages",
       "format": "{pacman} (pacman), {flatpak-all} (flatpak)"
     },
     {
-      "key": " {#36}   ",
+      "key": " {#36}  WM",
       "type": "wm"
     },
     {
-      "key": " {#36}   ",
+      "key": " {#36}  Terminal",
       "type": "terminal"
     },
     {
-      "key": " {#36} 󰞷  ",
+      "key": " {#36} 󰞷 Shell",
       "type": "shell"
     },
     {
-      "key": " {#36}   ",      
+      "key": " {#36}  CPU",
       "type": "cpu",
       "format": "{1}"
-    },    
+    },
     {
-      "key": " {#36}   ",
+      "key": " {#36}  RAM",
       "type": "memory"
     },
     {
-      "key": " {#36}   ",
+      "key": " {#36} 󰋊 Disk",
+      "type": "disk",
+      "folders": "/"
+    },
+    {
+      "key": " {#36}  Swap",
+      "type": "swap"
+    },
+    {
+      "key": " {#36}  Uptime",
       "type": "uptime"
     },
     {
       "key": " {#33} 󰮯 {#97}•",
       "type": "custom",
       "format": "{#30}󰊠 {#37}󰊠 {#36}󰊠 {#35}󰊠 {#34}󰊠 {#33}󰊠 {#32}󰊠 {#31}󰊠 "
-    },
-    {
-      "type": "text",
-      "text": " "
     }
   ]
 }
-
