@@ -5,7 +5,7 @@
   "editor.cursorSmoothCaretAnimation": "on",
   "explorer.compactFolders": false,
   "editor.fontLigatures": true,
-  "editor.fontFamily": "'JetBrainsMono Nerd Font', 'Iosevka', 'Menlo', Consolas, Courier New, spacemono",
+  "editor.fontFamily": "'IosevkaTerm Nerd Font', JetBrainsMono Nerd Font",
   "editor.fontWeight": "normal",
   "editor.minimap.autohide": "mouseover",
   "[typescript]": {
@@ -13,7 +13,7 @@
   },
   "editor.stickyScroll.enabled": false,
   "editor.overtypeCursorStyle": "line",
-  "terminal.integrated.fontFamily": " 'JetBrainsMono Nerd Font'",
+  "terminal.integrated.fontFamily": " 'IosevkaTerm Nerd Font' ,JetBrainsMono Nerd Font",
   "terminal.integrated.stickyScroll.enabled": false,
   "git.autofetch": true,
   "[typescriptreact]": {
@@ -40,9 +40,6 @@
   "[jsonc]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
-  "catppuccin.italicKeywords": false,
-  "catppuccin.accentColor": "teal",
-  "catppuccin.bracketMode": "dimmed",
   "editor.inlayHints.enabled": "on",
 
   "editor.semanticHighlighting.enabled": "configuredByTheme",
@@ -62,8 +59,6 @@
   "workbench.browser.openLocalhostLinks": false,
   "chat.mcp.gallery.enabled": true,
   "terminal.integrated.cursorBlinking": true,
-  "containers.containerClient": "com.microsoft.visualstudio.containers.docker",
-  "containers.orchestratorClient": "com.microsoft.visualstudio.orchestrators.dockercompose",
   "workbench.browser.showInTitleBar": true,
   "workbench.list.smoothScrolling": true,
   "terminal.integrated.smoothScrolling": true,
@@ -77,7 +72,7 @@
   "window.menuStyle": "native",
   "workbench.iconTheme": "gruvbox-material-icons",
   "workbench.productIconTheme": "fluent-icons",
-  "dart.flutterSdkPath": "/home/naruebet/Development/flutter",
+  "dart.flutterSdkPath": "/home/naruebet/Flutter-SDK/flutter",
   "dart.flutterCreatePlatforms": [
     "android"
   ],
@@ -94,7 +89,6 @@
   "terminal.integrated.windowsUseConptyDll": true,
   "window.customMenuBarAltFocus": false,
   "workbench.colorCustomizations": {},
-  "vscode_vibrancy.opacity": -0.1,
   "workbench.activityBar.location": "top",
   "window.enableMenuBarMnemonics": false,
   "window.menuBarVisibility": "visible",
