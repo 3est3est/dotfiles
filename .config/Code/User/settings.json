@@ -5,7 +5,7 @@
   "editor.cursorSmoothCaretAnimation": "on",
   "explorer.compactFolders": false,
   "editor.fontLigatures": true,
-  "editor.fontFamily": "'IosevkaTerm Nerd Font', JetBrainsMono Nerd Font",
+  "editor.fontFamily": "'JetBrainsMono Nerd Font'",
   "editor.fontWeight": "normal",
   "editor.minimap.autohide": "mouseover",
   "[typescript]": {
@@ -13,7 +13,7 @@
   },
   "editor.stickyScroll.enabled": false,
   "editor.overtypeCursorStyle": "line",
-  "terminal.integrated.fontFamily": " 'IosevkaTerm Nerd Font' ,JetBrainsMono Nerd Font",
+  "terminal.integrated.fontFamily": "'JetBrainsMono Nerd Font'",
   "terminal.integrated.stickyScroll.enabled": false,
   "git.autofetch": true,
   "[typescriptreact]": {
@@ -95,5 +95,5 @@
   "workbench.experimental.share.enabled": true,
   "chat.titleBar.openInAgentsWindow.enabled": false,
   "window.commandCenter": false,
-  "workbench.colorTheme": "Dark Rock",
+  "workbench.colorTheme": "Moegi Black",
 }
