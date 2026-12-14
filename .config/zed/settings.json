@@ -61,7 +61,7 @@
     "enabled": false
   },
   "terminal": {
-    "font_family": "IosevkaTerm Nerd Font",
+    "font_family": "JetBrainsMono Nerd Font",
     "shell": {
       "program": "fish"
     },
@@ -83,7 +83,7 @@
     "dock": "left"
   },
   "agent_ui_font_size": 18.0,
-  "ui_font_family": "IosevkaTerm Nerd Font",
+  "ui_font_family": "JetBrainsMono Nerd Font",
   "colorize_brackets": true,
   "reduce_motion": "off",
   "cursor_shape": "bar",
@@ -94,7 +94,7 @@
   },
   "cursor_blink": true,
   "buffer_line_height": "standard",
-  "buffer_font_family": "IosevkaTerm Nerd Font",
+  "buffer_font_family": "JetBrainsMono Nerd Font",
   "vim_mode": false,
   "icon_theme": {
     "mode": "system",
@@ -102,10 +102,10 @@
     "dark": "Material Icon Theme"
   },
   "ui_font_size": 17.0,
-  "buffer_font_size": 18.0,
+  "buffer_font_size": 17.0,
   "theme": {
     "mode": "dark",
-    "light": "Everforest Light Soft (blur)",
+    "light": "Catppuccin Latte (Blur)",
     "dark": "Catppuccin Espresso (Blur)"
   },
   "lsp_document_colors": "background"
