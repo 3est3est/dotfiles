@@ -6,15 +6,15 @@ if status is-interactive
     command -v direnv &>/dev/null && direnv hook fish | source
     command -v zoxide &>/dev/null && zoxide init fish --cmd cd | source
 
-    # fzf (Ctrl+T files, Ctrl+R history, Alt+C cd)
-    if command -q fzf
-        set -gx FZF_DEFAULT_OPTS "--height 40% --min-height 20+ --bind=ctrl-z:ignore"
-        fzf --fish | source
-    end
-
     # Abbrs
     abbr lg lazygit
     abbr lzd lazydocker
+
+    # fzf: Ctrl+R history, Ctrl+T files, Alt+C cd
+    if command -q fzf
+        set -gx FZF_DEFAULT_OPTS "--height=60% --layout=reverse --border"
+        fzf --fish | source
+    end
 end
 
 # Common use
@@ -45,13 +45,6 @@ alias bt="btop"
 #yazi
 alias yz="yazi"
 
-alias make="make -j(nproc)"
-alias ninja="ninja -j(nproc)"
-alias n="ninja"
-
-# remove orphan packages
-alias cleanup="pacman -Qtdq | xargs -r sudo pacman -Rsn"
-
 # Editor + man pager (bat)
 set -gx EDITOR nvim
 set -gx VISUAL nvim
@@ -60,12 +53,15 @@ if command -q bat
     set -gx MANROFFOPT -c
 end
 
-#spicetify
+# spicetify
 fish_add_path "$HOME/.spicetify"
 
 # bun
 set -gx BUN_INSTALL "$HOME/.bun"
 fish_add_path "$HOME/.bun/bin"
+
+# Obsidian-cli 
+fish_add_path "$HOME/.local/bin/obsidian"
 
 # Added by Antigravity CLI installer
 fish_add_path "$HOME/.local/bin"
