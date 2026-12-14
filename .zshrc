@@ -40,49 +40,63 @@ if (( $+functions[history-substring-search-up] )); then
   bindkey -M emacs '^N' history-substring-search-down
 fi
 
+# fzf: Ctrl+R history, Ctrl+T files, Alt+C cd
+# key bindings only (skipping completion.zsh so the Tab menu stays unchanged)
+if [[ -f /usr/share/fzf/key-bindings.zsh ]]; then
+  export FZF_DEFAULT_OPTS="--height=60% --layout=reverse --border"
+  source /usr/share/fzf/key-bindings.zsh
+fi
+
+# zsh-syntax-highlighting
 [[ -f /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]] \
   && source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-
 # pkgfile command-not-found handler 
 [[ -f /usr/share/doc/pkgfile/command-not-found.zsh ]] \
   && source /usr/share/doc/pkgfile/command-not-found.zsh
 
-# fzf keybindings + completion (Ctrl+R history, Ctrl+T files, Alt+C cd)
-export FZF_DEFAULT_OPTS="--height 40% --min-height 20+ --bind=ctrl-z:ignore"
-if [[ -d /usr/share/fzf ]]; then
-  [[ -f /usr/share/fzf/key-bindings.zsh ]] && source /usr/share/fzf/key-bindings.zsh
-  [[ -f /usr/share/fzf/completion.zsh ]] && source /usr/share/fzf/completion.zsh
-fi
 
-alias make="make -j$(nproc)"
-alias ninja="ninja -j$(nproc)"
-alias n="ninja"
-
-alias cleanup='pacman -Qtdq | xargs -r sudo pacman -Rsn'
+# Get the error message from journalctl
 alias jctl="journalctl -p 3 -xb"
 
+# Common use
 alias ..='cd ..'
 alias ...='cd ../..'
 alias ....='cd ../../..'
 alias .....='cd ../../../..'
 alias ......='cd ../../../../..'
 
+#neovim
 alias nv='nvim'
+#lazygit-yadm
 alias lyadm="lazygit --git-dir=$HOME/.local/share/yadm/repo.git --work-tree=$HOME"
+#clear && fastfetch
 alias cff="clear &&  fastfetch"
+#fastfetch
 alias ff="fastfetch"
+#btop
 alias bt="btop"
+#yazi
 alias yz="yazi"
+
+#eza
 alias ls="eza --icons --group-directories-first"
 
+# lazygit
 alias lg="lazygit"
+# lazydocker
 alias lzd="lazydocker"
 
+# Zoxide
 command -v zoxide &>/dev/null && eval "$(zoxide init zsh --cmd cd)"
+# direnv
 command -v direnv &>/dev/null && eval "$(direnv hook zsh)"
+
+#bun
 [[ -d "$HOME/.bun/bin" && ":$PATH:" != *":$HOME/.bun/bin:"* ]] && export PATH="$HOME/.bun/bin:$PATH"
+#spicetify
 [[ -d "$HOME/.spicetify" && ":$PATH:" != *":$HOME/.spicetify:"* ]] && export PATH="$HOME/.spicetify:$PATH"
 
+# starship custom promt
 eval "$(starship init zsh)"
 
 # Suppress the Java 25 restricted-native-access warning from Gradle's launcher.
