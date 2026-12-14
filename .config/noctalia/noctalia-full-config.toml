@@ -27,7 +27,7 @@ order = [ "default", "bar_2" ]
     auto_hide = false
     auto_hide_delay_ms = 0
     auto_hide_reserve_space = false
-    background_opacity = 0.89999997615814209
+    background_opacity = 1.0
     border = "outline_variant"
     border_width = 0.0
     capsule = true
@@ -35,13 +35,23 @@ order = [ "default", "bar_2" ]
     capsule_fill = "surface"
     capsule_opacity = 1.0
     capsule_padding = 6.0
-    capsule_thickness = 0.75999999046325684
+    capsule_thickness = 0.7599999904632568
     center = [ "clock", "date", "weather" ]
     compositor_blur = true
     concave_edge_corners = false
     contact_shadow = false
     enabled = true
-    end = [ "audio_visualizer", "tray", "group:g4", "group:g3", "battery", "keyboard_layout", "session" ]
+    end = [
+        "audio_visualizer",
+        "tray",
+        "group:g4",
+        "group:g3",
+        "output_volume",
+        "brightness",
+        "battery",
+        "keyboard_layout",
+        "session"
+    ]
     font_family = "JetBrainsMono NF"
     font_scale = 1.0
     font_weight = 500
@@ -51,7 +61,7 @@ order = [ "default", "bar_2" ]
     margin_edge = 0
     margin_ends = 0
     margin_opposite_edge = 0
-    padding = 8
+    padding = 0
     panel_overlap = 1
     position = "top"
     radius = 0
@@ -66,7 +76,7 @@ order = [ "default", "bar_2" ]
     show_tooltip = true
     smart_auto_hide = false
     start = [ "group:g1", "workspaces", "temp", "cpu", "ram", "active_window" ]
-    thickness = 34
+    thickness = 30
     widget_spacing = 4
 
         [bar.bar_2.dead_zone]
@@ -90,7 +100,7 @@ order = [ "default", "bar_2" ]
         enabled = true
         fill = "surface"
         id = "g3"
-        members = [ "network", "bluetooth", "volume", "brightness" ]
+        members = [ "network", "bluetooth" ]
         opacity = 1.0
         padding = 6.0
 
@@ -114,11 +124,11 @@ order = [ "default", "bar_2" ]
     border_width = 0.0
     capsule = true
     capsule_border_width = 1.0
-    capsule_fill = "shadow"
+    capsule_fill = "surface"
     capsule_opacity = 1.0
     capsule_padding = 6.0
     capsule_radius = 8.0
-    capsule_thickness = 0.75999999046325684
+    capsule_thickness = 0.7599999904632568
     center = [ "group:g2", "spacer_2", "weather" ]
     compositor_blur = false
     concave_edge_corners = true
@@ -147,7 +157,7 @@ order = [ "default", "bar_2" ]
     show_on_workspace_switch = true
     show_tooltip = true
     smart_auto_hide = false
-    start = [ "group:g4", "workspaces", "temp", "cpu", "ram", "active_window" ]
+    start = [ "group:g4", "workspaces", "temp", "cpu", "ram", "active_window", "bar" ]
     thickness = 34
     widget_spacing = 6
 
@@ -159,7 +169,7 @@ order = [ "default", "bar_2" ]
         accordion_direction = "end"
         border_width = 1.0
         enabled = true
-        fill = "shadow"
+        fill = "surface"
         id = "g4"
         members = [ "launcher", "wallpaper", "mirror" ]
         opacity = 1.0
@@ -171,9 +181,9 @@ order = [ "default", "bar_2" ]
         accordion_direction = "end"
         border_width = 1.0
         enabled = true
-        fill = "shadow"
+        fill = "surface"
         id = "g2"
-        members = [ "clock_icon", "clock", "dots_icons", "date" ]
+        members = [ "clock_icon", "clock", "date" ]
         opacity = 1.0
         padding = 6.0
         radius = 8.0
@@ -183,7 +193,7 @@ order = [ "default", "bar_2" ]
         accordion_direction = "end"
         border_width = 1.0
         enabled = true
-        fill = "shadow"
+        fill = "surface"
         id = "g3"
         members = [ "network", "bluetooth", "volume", "brightness" ]
         opacity = 1.0
@@ -195,10 +205,10 @@ order = [ "default", "bar_2" ]
         accordion_direction = "end"
         border_width = 1.0
         enabled = true
-        fill = "shadow"
+        fill = "surface"
         id = "g5"
         members = [ "notifications", "clipboard" ]
-        opacity = 0.89999997615814209
+        opacity = 0.8999999761581421
         padding = 6.0
         radius = 8.0
 
@@ -284,7 +294,7 @@ active_opacity = 1.0
 active_scale = 1.0
 auto_hide = false
 auto_hide_reveal_delay_ms = 250
-background_opacity = 0.89999997615814209
+background_opacity = 0.8999999761581421
 border = "outline_variant"
 border_width = 0.0
 colorize_icons = false
@@ -295,8 +305,8 @@ enabled = false
 icon_saturation = 1.0
 icon_shadow = false
 icon_size = 45
-inactive_opacity = 0.85000002384185791
-inactive_scale = 0.85000002384185791
+inactive_opacity = 0.8500000238418579
+inactive_scale = 0.8500000238418579
 item_spacing = 0
 launcher_custom_image = ""
 launcher_custom_image_colorize = false
@@ -482,6 +492,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -501,16 +512,17 @@ widget_order = [
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
         background_color = "surface_container"
-        background_opacity = 0.40000000000000002
+        background_opacity = 0.4
         background_radius = 12.0
         center_password_text = true
-        input_opacity = 0.90000000000000002
+        input_opacity = 0.9
         input_radius = 12.0
         layout = "compact"
         show_caps_lock = true
         show_keyboard_layout = false
         show_login_button = true
         show_media = false
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = false
         show_unlock_hint = false
@@ -562,7 +574,7 @@ temperature_day = 6500
 temperature_night = 4000
 
 [notification]
-background_opacity = 0.97000002861022949
+background_opacity = 0.9700000286102295
 border = true
 border_color = "outline_variant"
 border_width = 1.0
@@ -587,7 +599,7 @@ show_progress_bar = true
 width = 360
 
 [osd]
-background_opacity = 0.79999995231628418
+background_opacity = 0.7999999523162842
 border = true
 border_color = "outline_variant"
 border_width = 1.0
@@ -621,15 +633,28 @@ scale = 1.0
     volume_output = true
     wifi = true
 
+[plugin_settings."ashur-d/wallpaper-widget"]
+notify_on_change = false
+
 [plugin_settings."dotnetrob/cat"]
 panel_placement = "floating"
 
 [plugin_settings."elijaharch/wl-screen-mirror"]
-controls_placement = "attached"
+controls_placement = "floating"
+
+[plugin_settings."ishan0121/wallpaper-deck"]
+include_wallhaven_downloads = false
+
+[plugin_settings."johnnyp0t/niri-workspace-stack"]
+navigator_placement = "floating"
+
+[plugin_settings."yuuto/calculator"]
+angle_unit = "deg"
+panel_placement = "floating"
 
 [plugins]
 auto_update = "all"
-enabled = [ "kenn/keybind-cheatsheet", "elijaharch/wl-screen-mirror" ]
+enabled = [ "kenn/keybind-cheatsheet", "elijaharch/wl-screen-mirror", "liamwh/emoji-picker" ]
 
     [[plugins.source]]
     enabled = true
@@ -709,15 +734,15 @@ umbriel_overview_type_to_launch_enabled = false
     pinned = [
         "kitty",
         "brave-origin",
+        "com.microsoft.VSCode",
         "discord",
         "spotify",
-        "dev.zed.Zed",
         "obsidian",
         "org.bleachbit.BleachBit",
-        "com.microsoft.VSCode",
+        "localsend",
+        "dev.zed.Zed",
         "steam",
         "org.vinegarhq.Sober",
-        "localsend",
         "yazi",
         "Alacritty",
         "mpv",
@@ -744,6 +769,10 @@ umbriel_overview_type_to_launch_enabled = false
         [shell.launcher.panels]
         ignored = [ "polkit", "setup-wizard", "test", "launcher" ]
 
+        [shell.launcher.providers.panels]
+        global = true
+        prefix = ""
+
     [shell.mpris]
     blacklist = []
 
@@ -753,7 +782,7 @@ umbriel_overview_type_to_launch_enabled = false
     borders = true
     clipboard_placement = "floating"
     clipboard_position = "center"
-    control_center_placement = "attached"
+    control_center_placement = "floating"
     control_center_position = "auto"
     floating_layer = "overlay"
     floating_offset = 8
@@ -771,7 +800,7 @@ umbriel_overview_type_to_launch_enabled = false
     session_position = "center"
     shadow = true
     transparency_mode = "soft"
-    wallpaper_placement = "attached"
+    wallpaper_placement = "floating"
     wallpaper_position = "auto"
     wallpaper_show_names = true
 
@@ -787,10 +816,7 @@ umbriel_overview_type_to_launch_enabled = false
     [shell.screenshot]
     annotate = false
     append_mode_suffix = true
-    close_on_copy = true
-    close_on_save = true
     confirm_region = false
-    copy_on_close = false
     copy_to_clipboard = true
     directory = ""
     filename_pattern = ""
@@ -800,7 +826,7 @@ umbriel_overview_type_to_launch_enabled = false
     pipe_to_command = false
     quality = 90
     region_border_width = 2.0
-    region_dim_opacity = 0.64999997615814209
+    region_dim_opacity = 0.6499999761581421
     region_modifier = "none"
     remember_last_region = false
     save_to_file = false
@@ -872,7 +898,7 @@ umbriel_overview_type_to_launch_enabled = false
         variant = "destructive"
 
     [shell.shadow]
-    alpha = 0.55000001192092896
+    alpha = 0.550000011920929
     direction = "center"
 
     [shell.window_switcher]
@@ -927,8 +953,8 @@ swap_pct_activity_threshold = 20.0
 swap_pct_critical_threshold = 80.0
 
 [theme]
-builtin = "Gruvbox"
-community_palette = "Everforest Material"
+builtin = "Catppuccin"
+community_palette = "Gruvbox Material Hard"
 custom_palette = "wallhaven-7j1o3v-rb"
 mode = "dark"
 pure_black_dark = true
@@ -936,11 +962,11 @@ shell_mode = "follow"
 source = "community"
 sync_color_scheme = true
 terminal_colors = "palette"
-wallpaper_scheme = "m3-monochrome"
+wallpaper_scheme = "m3-rainbow"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "btop", "cava", "gtk3", "gtk4", "niri" ]
-    community_ids = [ "opencode", "discord", "micro", "obsidian", "zed", "papirus-icons", "fzf", "yazi" ]
+    community_ids = [ "opencode", "discord", "micro", "zed", "papirus-icons", "fzf", "yazi" ]
     enable_builtin_templates = true
     enable_community_templates = true
 
@@ -966,7 +992,7 @@ transition_on_startup = false
     recursive = false
 
 [weather]
-effects = true
+effects = false
 enabled = true
 refresh_minutes = 30
 unit = "metric"
@@ -984,12 +1010,15 @@ mirrored = false
 show_when_idle = false
 type = "audio_visualizer"
 
+[widget.bar]
+type = "ishan0121/wallpaper-deck:bar"
+
 [widget.bluetooth]
-hide_when_adapter_off = true
+hide_when_adapter_off = false
 type = "bluetooth"
 
 [widget.brightness]
-show_label = false
+show_label = true
 type = "brightness"
 
 [widget.clipboard]
@@ -1061,6 +1090,7 @@ type = "elijaharch/wl-screen-mirror:mirror"
 type = "elijaharch/wl-screen-mirror:mirror"
 
 [widget.network]
+scale = 0.9000000000000001
 show_label = false
 type = "network"
 
@@ -1074,6 +1104,7 @@ type = "sysmon"
 
 [widget.output_volume]
 device = "output"
+mute_color = "primary"
 type = "volume"
 
 [widget.ram]
@@ -1100,9 +1131,13 @@ stat = "cpu_temp"
 type = "sysmon"
 visualization = "none"
 
+[widget.tray]
+color = "surface"
+type = "tray"
+
 [widget.volume]
 mute_color = "primary"
-show_label = false
+show_label = true
 type = "volume"
 
 [widget.weather]
@@ -1111,5 +1146,8 @@ show_condition = true
 type = "weather"
 
 [widget.workspaces]
-pill_scale = 0.84999999999999998
+empty_color = "tertiary"
+occupied_color = "tertiary"
+pill_scale = 0.85
+show_labels = false
 type = "workspaces"
