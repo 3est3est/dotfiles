@@ -64,13 +64,12 @@
   "terminal.integrated.smoothScrolling": true,
   "notebook.output.scrolling": true,
   "window.zoomLevel": 1,
-  "terminal.integrated.defaultProfile.linux": "fish",
+  "terminal.integrated.defaultProfile.linux": "zsh",
   "editor.smoothScrolling": true,
   "workbench.list.horizontalScrolling": true,
   "terminal.integrated.tabs.defaultIcon": "console",
   "terminal.external.linuxExec": "kitty",
   "window.menuStyle": "native",
-  "workbench.iconTheme": "gruvbox-material-icons",
   "workbench.productIconTheme": "fluent-icons",
   "dart.flutterSdkPath": "/home/naruebet/Flutter-SDK/flutter",
   "dart.flutterCreatePlatforms": [
@@ -95,5 +94,11 @@
   "workbench.experimental.share.enabled": true,
   "chat.titleBar.openInAgentsWindow.enabled": false,
   "window.commandCenter": false,
-  "workbench.colorTheme": "Moegi Black",
+  "workbench.colorTheme": "Gruvbox Dark Hard",
+  "editor.codeLensFontFamily": "'JetBrainsMono Nerd Font'",
+  "editor.inlayHints.fontFamily": "'JetBrainsMono Nerd Font'",
+  "[luau]": {
+    "editor.defaultFormatter": "JohnnyMorganz.stylua"
+  },
+  "workbench.iconTheme": "material-icon-theme",
 }
