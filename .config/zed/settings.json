@@ -1,5 +1,6 @@
 
 {
+  "cli_default_open_behavior": "existing_window",
   "cursor_animation": {
     "enabled": true
   },
@@ -30,7 +31,7 @@
     "button_layout": "close:minimize,maximize",
     "show_branch_name": true,
     "show_menus": false,
-    "show_branch_status_icon": false
+    "show_branch_status_icon": true
   },
   "status_bar": {
     "show_active_file": true,
@@ -39,12 +40,6 @@
   "agent": {
     "threads_sidebar": {
       "position": "right"
-    },
-    "default_model": {
-      "provider": "openrouter",
-      "model": "z-ai/glm-5.2:free",
-      "enable_thinking": true,
-      "effort": "high"
     },
     "favorite_models": [],
     "model_parameters": []
@@ -63,11 +58,11 @@
   "terminal": {
     "font_family": "JetBrainsMono Nerd Font",
     "shell": {
-      "program": "fish"
+      "program": "zsh"
     },
     "blinking": "on",
     "cursor_shape": "block",
-    "font_size": 16.0
+    "font_size": 17.0
   },
   "tabs": {
     "show_diagnostics": "off",
@@ -82,9 +77,13 @@
     "entry_spacing": "standard",
     "dock": "left"
   },
-  "agent_ui_font_size": 18.0,
+  "agent_ui_font_size": 16.0,
   "ui_font_family": "JetBrainsMono Nerd Font",
   "colorize_brackets": true,
+  "indent_guides": {
+    "enabled": true,
+    "coloring": "indent_aware"
+  },
   "reduce_motion": "off",
   "cursor_shape": "bar",
   "text_rendering_mode": "platform_default",
@@ -95,18 +94,21 @@
   "cursor_blink": true,
   "buffer_line_height": "standard",
   "buffer_font_family": "JetBrainsMono Nerd Font",
+  "buffer_font_features": {
+    "calt": false
+  },
   "vim_mode": false,
   "icon_theme": {
     "mode": "system",
     "light": "Material Icon Theme",
     "dark": "Material Icon Theme"
   },
-  "ui_font_size": 17.0,
+  "ui_font_size": 16.0,
   "buffer_font_size": 17.0,
   "theme": {
     "mode": "dark",
     "light": "Catppuccin Latte (Blur)",
-    "dark": "Catppuccin Espresso (Blur)"
+    "dark": "Gruvbox Material Dark Mix"
   },
   "lsp_document_colors": "background"
 }
