@@ -4,7 +4,7 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "everforest",
+      colorscheme = "gruvbox-material",
     },
   },
 
@@ -34,11 +34,6 @@ return {
     },
   },
   {
-    "ellisonleao/gruvbox.nvim",
-    opts = { transparent_mode = true },
-    priority = 1000,
-  },
-  {
     "catppuccin/nvim",
     name = "catppuccin",
     opts = {
@@ -47,14 +42,6 @@ return {
       float = {
         transparent = true,
       },
-    },
-    priority = 1000,
-  },
-  {
-    "rose-pine/neovim",
-    name = "rose-pine",
-    opts = {
-      enable = { transparency = true },
     },
     priority = 1000,
   },
@@ -69,6 +56,17 @@ return {
     end,
   },
   {
+    "sainnhe/gruvbox-material",
+    lazy = true,
+    priority = 1000,
+    init = function()
+      vim.g.gruvbox_material_foreground = "mix"
+      vim.g.gruvbox_material_background = "hard"
+      vim.g.gruvbox_material_transparent_background = 2
+      vim.g.gruvbox_material_float_style = "blend"
+    end,
+  },
+  {
     "sainnhe/sonokai",
     lazy = true,
     priority = 1000,
@@ -76,11 +74,5 @@ return {
       vim.g.sonokai_transparent_background = 2
       vim.g.sonokai_float_style = "blend"
     end,
-  },
-  {
-    "Mofiqul/dracula.nvim",
-    lazy = true,
-    opts = { transparency = true },
-    priority = 1000,
   },
 }
