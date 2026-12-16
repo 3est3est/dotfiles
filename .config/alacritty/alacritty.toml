@@ -1,12 +1,12 @@
 
 [general]
 import = [
-  # "~/.config/alacritty/themes/moonfly.toml"
+  # "~/.config/alacritty/themes/gruvbox_material_hard_dark.toml"
   "~/.config/alacritty/themes/noctalia.toml",
 ]
 
 [window]
-opacity = 0.78
+opacity = 0.80
 
 [font]
 size = 13
