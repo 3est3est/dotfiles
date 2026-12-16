@@ -1,5 +1,18 @@
 
 {
+  "git": {
+    "date_format": "locale"
+  },
+  "close_panel_on_toggle": false,
+  "active_pane_modifiers": {
+    "inactive_opacity": 1.0
+  },
+  "window_title_format": "${projectName}${separator}${fileName}",
+  "base_keymap": "Zed",
+  "helix_mode": false,
+  "use_display_p3": false,
+  "when_closing_with_no_tabs": "platform_default",
+  "accessible_mode": false,
   "cli_default_open_behavior": "existing_window",
   "cursor_animation": {
     "enabled": true
@@ -28,7 +41,15 @@
     "show_pinned_tabs_in_separate_row": false
   },
   "title_bar": {
-    "button_layout": "close:minimize,maximize",
+    "button_layout": "platform_default",
+    "open_menus_on_hover": false,
+    "show_user_picture": true,
+    "show_user_menu": true,
+    "show_sign_in": true,
+    "show_onboarding_banner": true,
+    "show_project_items": true,
+    "show_worktree_name": true,
+    "show": "always",
     "show_branch_name": true,
     "show_menus": false,
     "show_branch_status_icon": true
@@ -65,15 +86,18 @@
     "font_size": 17.0
   },
   "tabs": {
+    "show_close_button": "hover",
     "show_diagnostics": "off",
     "close_position": "right",
     "git_status": true,
     "file_icons": true
   },
   "project_panel": {
+    "folder_indicator": "icon",
+    "hide_gitignore": false,
     "button": true,
     "git_status_indicator": false,
-    "bold_folder_labels": false,
+    "bold_folder_labels": true,
     "entry_spacing": "standard",
     "dock": "left"
   },
