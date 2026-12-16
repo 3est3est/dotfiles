@@ -18,6 +18,8 @@ autoload -Uz compinit && compinit -C
 setopt AUTO_MENU COMPLETE_IN_WORD
 zstyle ':completion:*' menu select
 zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
+zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
+
 
 unsetopt BEEP LIST_BEEP
 
