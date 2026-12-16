@@ -250,8 +250,8 @@ layout {
     struts {
         left -3
          right -3
-         top -5
-         bottom -5
+         top -3
+         bottom -3
     }
 }
 
