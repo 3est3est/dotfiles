@@ -402,8 +402,8 @@ binds {
     // shows a list of important hotkeys.
     Mod+Shift+Slash { show-hotkey-overlay; }
     // Custom File
-    Mod+E hotkey-overlay-title="Open File Manager: Thunar" { spawn "thunar"; }
-    Mod+Shift+E hotkey-overlay-title="Open File Manager: Nautilus" { spawn "nautilus"; }
+    Mod+E hotkey-overlay-title="Open File Manager: Luciole" { spawn "luciole"; }
+    Mod+Shift+E hotkey-overlay-title="Open File Manager: Thunar" { spawn "thunar"; }
     
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+T hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
