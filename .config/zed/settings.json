@@ -119,7 +119,7 @@
   "buffer_line_height": "standard",
   "buffer_font_family": "JetBrainsMono Nerd Font",
   "buffer_font_features": {
-    "calt": false
+    "calt": true,
   },
   "vim_mode": false,
   "icon_theme": {
