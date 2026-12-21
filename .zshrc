@@ -85,6 +85,8 @@ alias ls="eza --icons --group-directories-first"
 
 # lazygit
 alias lg="lazygit"
+# gitunia
+alias gtn="gitunia"
 # lazydocker
 alias lzd="lazydocker"
 
