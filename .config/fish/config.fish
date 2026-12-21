@@ -9,6 +9,7 @@ if status is-interactive
     # Abbrs
     abbr lg lazygit
     abbr lzd lazydocker
+    abbr gtn gitunia
 
     # fzf: Ctrl+R history, Ctrl+T files, Alt+C cd
     if command -q fzf
