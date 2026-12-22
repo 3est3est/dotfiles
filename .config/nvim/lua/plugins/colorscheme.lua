@@ -8,24 +8,11 @@ return {
     },
   },
 
-  -- ColorScheme
+  -- ColorScheme (tokyonight / catppuccin: specs already exist in LazyVim core)
   {
     "folke/tokyonight.nvim",
     opts = {
       style = "night",
-      transparent = true,
-      styles = {
-        sidebars = "transparent",
-        floats = "transparent",
-      },
-    },
-    priority = 1000,
-  },
-  {
-    "craftzdog/solarized-osaka.nvim",
-    lazy = false,
-    priority = 1000,
-    opts = {
       transparent = true,
       styles = {
         sidebars = "transparent",
@@ -43,7 +30,18 @@ return {
         transparent = true,
       },
     },
+  },
+  {
+    "craftzdog/solarized-osaka.nvim",
+    lazy = true,
     priority = 1000,
+    opts = {
+      transparent = true,
+      styles = {
+        sidebars = "transparent",
+        floats = "transparent",
+      },
+    },
   },
   {
     "sainnhe/everforest",
