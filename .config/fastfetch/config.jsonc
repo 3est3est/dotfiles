@@ -1,37 +1,33 @@
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "logo": {
-    "source": "/home/naruebet/Pictures/Logo/logo.txt",
+    "source": "arch_small",
     "type": "auto",
     "padding": {
-      "top": 0,
+      "top": 1,
       "right": 2,
       "left": 2
     }
-    // "color": {
-    //   "1": "36",
-    //   "2": "36"
-    // }
   },
   "display": {
-    "separator": " ",
+    "separator": "",
     "key": {
-      "width": 14
+      "width": 15
     }
   },
   "modules": [
     {
       "key": " ",
       "type": "title",
-      "format": "  {#36}{user-name}{#37}@{#34}{host-name}"
+      "format": "  {#36}{user-name}{#37}@{#36}{host-name}"
     },
     {
-      "key": " {#34}  OS",
+      "key": " {#36}  OS",
       "type": "os",
-      "format": "{2}"
+      "format": "{2} (Btw)"
     },
     {
-      "key": " {#35}  Kernel",
+      "key": " {#36}  Kernel",
       "type": "kernel"
     },
     {
@@ -39,26 +35,20 @@
       "type": "host"
     },
     {
-      "key": " {#32} 󰍹 Display",
-      "type": "display",
-      "dsForceDrm": true,
-      "format": "{width}x{height} @ {refresh-rate} Hz"
-    },
-    {
-      "key": " {#33} 󰏖 Packages",
+      "key": " {#36} 󰏖 Packages",
       "type": "packages",
       "format": "{pacman} (pacman), {flatpak-all} (flatpak)"
     },
     {
-      "key": " {#31}  WM",
+      "key": " {#36}  WM",
       "type": "wm"
     },
     {
-      "key": " {#34}  Terminal",
+      "key": " {#36} 󰞷 Terminal",
       "type": "terminal"
     },
     {
-      "key": " {#35} 󰞷 Shell",
+      "key": " {#36}  Shell",
       "type": "shell"
     },
     {
@@ -67,32 +57,17 @@
       "format": "{1}"
     },
     {
-      "key": " {#32} 󰢮 GPU",
-      "type": "gpu",
-      "hideType": "integrated",
-      "format": "{vendor} {name}"
-    },
-    {
-      "key": " {#33}  RAM",
+      "key": " {#36}  RAM",
       "type": "memory"
     },
     {
-      "key": " {#31}  Swap",
-      "type": "swap"
-    },
-    {
-      "key": " {#34} 󰋊 Disk",
+      "key": " {#36} 󰋊 Disk",
       "type": "disk",
       "folders": "/"
     },
     {
-      "key": " {#35}  Uptime",
+      "key": " {#36}  Uptime",
       "type": "uptime"
-    },
-    {
-      "key": " {#36} 󰃮 Age",
-      "type": "command",
-      "text": "printf '%s days' $(( ($(date +%s) - $(stat -c %W /)) / 86400 ))"
     },
     {
       "key": " {#33} 󰮯 {#97}•••••",
