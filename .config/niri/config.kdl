@@ -123,10 +123,6 @@ layout {
         // Fixed sets the width in logical pixels exactly.
         // fixed 1920
     }
-    
-    // Set transparent workspace background color so the backdrop is visible at all times.
-    background-color "transparent"
-
 
     // You can also customize the heights that "switch-preset-window-height" (Mod+Ctrl+Shift+R) toggles between.
     // preset-window-heights { }
@@ -230,16 +226,16 @@ layout {
         // pixels and match the CSS box-shadow properties.
 
         // Softness controls the shadow blur radius.
-        softness 30
+        softness 28
 
         // Spread expands the shadow.
-        spread 5
+        spread 2
 
         // Offset moves the shadow relative to the window.
-        offset x=0 y=5
+        offset x=0 y=6
 
         // You can also change the shadow color and opacity.
-        color "#0007"
+        color "#00000099"
     }
 
     // Struts shrink the area occupied by windows, similarly to layer-shell panels.
@@ -369,7 +365,7 @@ blur {
 // (This example rule is commented out with a "/-" in front.)
 window-rule {
     draw-border-with-background false
-    geometry-corner-radius 18
+    geometry-corner-radius 20
     clip-to-geometry true
 }
 
