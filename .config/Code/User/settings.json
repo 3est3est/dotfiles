@@ -94,11 +94,11 @@
   "workbench.experimental.share.enabled": true,
   "chat.titleBar.openInAgentsWindow.enabled": false,
   "window.commandCenter": false,
-  "workbench.colorTheme": "Gruvbox Dark Hard",
   "editor.codeLensFontFamily": "'JetBrainsMono Nerd Font'",
   "editor.inlayHints.fontFamily": "'JetBrainsMono Nerd Font'",
   "[luau]": {
     "editor.defaultFormatter": "JohnnyMorganz.stylua"
   },
   "workbench.iconTheme": "material-icon-theme",
+  "workbench.colorTheme": "Gruvbox Dark Hard",
 }
