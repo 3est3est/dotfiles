@@ -753,7 +753,7 @@ umbriel_overview_type_to_launch_enabled = false
     speed = 1.0
 
     [shell.greeter_sync]
-    auto_sync = true
+    auto_sync = false
 
     [shell.keyboard_layout]
 
@@ -1001,11 +1001,11 @@ shell_mode = "follow"
 source = "community"
 sync_color_scheme = true
 terminal_colors = "palette"
-wallpaper_scheme = "m3-rainbow"
+wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "btop", "cava", "gtk3", "gtk4", "luciole", "niri" ]
-    community_ids = [ "opencode", "discord", "micro", "zed", "papirus-icons", "bat", "fzf", "yazi" ]
+    community_ids = [ "opencode", "discord", "micro", "zed", "whitesur-icons", "bat", "fzf", "herdr", "yazi" ]
     enable_builtin_templates = true
     enable_community_templates = true
 

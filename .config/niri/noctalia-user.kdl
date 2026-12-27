@@ -16,19 +16,19 @@ layer-rule {
   match namespace="^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
   background-effect {
     xray false
-    //blur true
-    }
+    blur true
+  }
 }
 
 /* Disable blur ONLY on Noctalia bar. */
-layer-rule {
-  match namespace="^noctalia-bar-[^\"]+$"
-
-  background-effect {
-      blur false
-      xray false
-    }
-}
+// layer-rule {
+//   match namespace="^noctalia-bar-[^\"]+$"
+//
+//   background-effect {
+//       blur false
+//       xray false
+//     }
+// }
 
 /* Enable blur on noctalia's window switcher and disable xray. */
 layer-rule {
@@ -74,7 +74,8 @@ binds {
     XF86MonBrightnessDown { spawn-sh "noctalia msg brightness-down"; }
 
     Mod+Alt+D { spawn-sh "noctalia msg dock-toggle"; }
-    Mod+Alt+L hotkey-overlay-title="Lock the Screen: noctalia" { spawn-sh "noctalia msg session lock"; }
+    // Mod+Alt+L hotkey-overlay-title="lock the screen: noctalia" { spawn-sh "noctalia msg session lock"; }
+    Mod+Alt+L hotkey-overlay-title="lock the screen awm" { spawn "/home/naruebet/.local/bin/awm-lock" "koi" "ffffff"; }
     Ctrl+Mod+Alt+R { spawn-sh "noctalia msg config-reload"; }
     Mod+V { spawn-sh "noctalia msg panel-toggle clipboard"; }
     Mod+Shift+W { spawn-sh "noctalia msg panel-toggle wallpaper"; }
