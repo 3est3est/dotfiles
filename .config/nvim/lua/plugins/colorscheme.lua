@@ -8,7 +8,7 @@ return {
     },
   },
 
-  -- ColorScheme (tokyonight / catppuccin: specs already exist in LazyVim core)
+  -- ColorScheme
   {
     "folke/tokyonight.nvim",
     opts = {
