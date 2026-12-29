@@ -9,7 +9,7 @@ colorize_icons = false
 enable_notification_sounds = true
 enable_overdrive = false
 enable_power_sounds = true
-enable_screenshot_sounds = false
+enable_screenshot_sounds = true
 enable_sounds = true
 enable_volume_sounds = true
 sound_theme = "freedesktop"
@@ -28,13 +28,13 @@ order = [ "default", "bar_2" ]
     auto_hide = false
     auto_hide_delay_ms = 0
     auto_hide_reserve_space = false
-    background_opacity = 1.0
+    background_opacity = 0.7999999523162842
     border = "outline_variant"
     border_width = 0.0
     capsule = true
     capsule_border_width = 1.0
     capsule_fill = "surface"
-    capsule_opacity = 1.0
+    capsule_opacity = 0.0
     capsule_padding = 6.0
     capsule_thickness = 0.7599999904632568
     center = [ "date", "clock", "weather" ]
@@ -59,25 +59,25 @@ order = [ "default", "bar_2" ]
     hover_highlight = true
     icon_color = "primary"
     layer = "top"
-    margin_edge = 4
-    margin_ends = 10
+    margin_edge = 0
+    margin_ends = 0
     margin_opposite_edge = 0
-    padding = 3
+    padding = 2
     panel_overlap = 1
     position = "top"
-    radius = 8
-    radius_bottom_left = 8
-    radius_bottom_right = 8
-    radius_top_left = 8
-    radius_top_right = 8
+    radius = 0
+    radius_bottom_left = 0
+    radius_bottom_right = 0
+    radius_top_left = 0
+    radius_top_right = 0
     reserve_space = true
-    scale = 1.0
+    scale = 0.949999988079071
     shadow = true
     show_on_workspace_switch = true
     show_tooltip = true
     smart_auto_hide = false
-    start = [ "group:g1", "workspaces", "temp", "cpu", "ram", "active_window" ]
-    thickness = 32
+    start = [ "group:g1", "workspaces", "temp", "cpu", "ram", "taskbar", "active_window" ]
+    thickness = 28
     widget_spacing = 1
 
         [bar.bar_2.dead_zone]
@@ -91,7 +91,7 @@ order = [ "default", "bar_2" ]
         fill = "surface"
         id = "g1"
         members = [ "launcher", "wallpaper", "mirror_2" ]
-        opacity = 1.0
+        opacity = 0.0
         padding = 6.0
 
         [[bar.bar_2.capsule_group]]
@@ -102,7 +102,7 @@ order = [ "default", "bar_2" ]
         fill = "surface"
         id = "g3"
         members = [ "network", "bluetooth" ]
-        opacity = 1.0
+        opacity = 0.0
         padding = 6.0
 
         [[bar.bar_2.capsule_group]]
@@ -113,7 +113,7 @@ order = [ "default", "bar_2" ]
         fill = "surface"
         id = "g4"
         members = [ "notifications", "clipboard" ]
-        opacity = 1.0
+        opacity = 0.0
         padding = 6.0
 
     [bar.default]
@@ -432,7 +432,7 @@ up = [ "Up" ]
 validate = [ "Return", "KP_Enter", "space" ]
 
 [location]
-address = "Nakhon Ratchasima"
+address = "Nang Rong"
 auto_locate = false
 custom_schedule = false
 sunrise = ""
@@ -534,12 +534,12 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@winit"]
     box_height = 196.0
     box_width = 810.0
-    cx = 953.0000610351562
-    cy = 851.0
+    cx = 959.9992065429688
+    cy = 889.719970703125
     enabled = true
     output = "winit"
-    placement_height = 1033.0
-    placement_width = 1906.0
+    placement_height = 1080.0
+    placement_width = 1920.0
     rotation = 0.0
     type = "login_box"
 
@@ -992,7 +992,7 @@ swap_pct_activity_threshold = 20.0
 swap_pct_critical_threshold = 80.0
 
 [theme]
-builtin = "Catppuccin"
+builtin = "Gruvbox"
 community_palette = "Gruvbox Material Hard"
 custom_palette = "wallhaven-7j1o3v-rb"
 mode = "dark"
@@ -1001,7 +1001,7 @@ shell_mode = "follow"
 source = "community"
 sync_color_scheme = true
 terminal_colors = "palette"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "m3-monochrome"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "btop", "cava", "gtk3", "gtk4", "luciole", "niri" ]
@@ -1037,7 +1037,7 @@ refresh_minutes = 30
 unit = "metric"
 
 [widget.active_window]
-icon_size = 14.0
+icon_size = 16
 max_length = 260
 min_length = 80.0
 title_scroll = "none"
@@ -1121,7 +1121,7 @@ art_size = 16.0
 hide_when_no_media = true
 max_length = 220.0
 min_length = 80.0
-title_scroll = "none"
+title_scroll = "while_playing"
 type = "media"
 
 [widget.mirror]
@@ -1166,6 +1166,15 @@ type = "spacer"
 stat = "disk_used"
 type = "sysmon"
 visualization = "none"
+
+[widget.taskbar]
+enabled = false
+only_active_workspace = true
+scale = 1.05
+show_workspace_label = false
+type = "taskbar"
+window_title_max_width = 67
+workspace_group_capsule = false
 
 [widget.temp]
 stat = "cpu_temp"
