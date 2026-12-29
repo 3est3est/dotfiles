@@ -186,8 +186,8 @@ layout {
         // If you enable the border, you probably want to disable the focus ring.
         off
         width 1
-        active-color "#7fc8ff"
-        inactive-color "#505050"
+        // active-color "#7fc8ff"
+        // inactive-color "#505050"
         
         // Color of the border around windows that request your attention.
         // urgent-color "#9b0000"
@@ -252,7 +252,6 @@ layout {
 
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
-// spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
 spawn-sh-at-startup "env LC_TIME=en_US.UTF-8 noctalia"
 
 
@@ -364,7 +363,7 @@ blur {
 // (This example rule is commented out with a "/-" in front.)
 window-rule {
     draw-border-with-background false
-    geometry-corner-radius 20
+    geometry-corner-radius 18
     clip-to-geometry true
 }
 
