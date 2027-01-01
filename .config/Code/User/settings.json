@@ -4,8 +4,8 @@
   "editor.cursorBlinking": "smooth",
   "editor.cursorSmoothCaretAnimation": "on",
   "explorer.compactFolders": false,
-  "editor.fontLigatures": true,
-  "editor.fontFamily": "'JetBrainsMono Nerd Font'",
+  "editor.fontLigatures": "'calt', 'zero', 'cv02', 'cv61'",
+  "editor.fontFamily": "'Maple Mono NF',JetBrainsMono Nerd Font",
   "editor.fontWeight": "normal",
   "editor.minimap.autohide": "mouseover",
   "[typescript]": {
