@@ -117,9 +117,13 @@
   },
   "cursor_blink": true,
   "buffer_line_height": "standard",
-  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "buffer_font_family": "Maple Mono NF",
   "buffer_font_features": {
     "calt": true,
+    "zero": 1,
+    // "cv01": 1,
+    "cv02": 1,
+    "cv61": 1,
   },
   "vim_mode": false,
   "icon_theme": {
@@ -132,7 +136,7 @@
   "theme": {
     "mode": "dark",
     "light": "Catppuccin Latte (Blur)",
-    "dark": "Gruvbox Material Dark Mix"
+    "dark": "Everforest Dark Hard (material)"
   },
   "lsp_document_colors": "background"
 }
