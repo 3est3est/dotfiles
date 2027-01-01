@@ -36,8 +36,9 @@ order = [ "default", "bar_2" ]
     capsule_fill = "surface"
     capsule_opacity = 0.0
     capsule_padding = 6.0
+    capsule_radius = 4.0
     capsule_thickness = 0.7599999904632568
-    center = [ "date", "clock", "weather" ]
+    center = [ "group:g2" ]
     compositor_blur = true
     concave_edge_corners = false
     contact_shadow = false
@@ -48,37 +49,37 @@ order = [ "default", "bar_2" ]
         "group:g4",
         "group:g3",
         "output_volume",
-        "brightness",
+        "group:g5",
         "battery",
         "keyboard_layout",
         "session"
     ]
-    font_family = "ZedMono NF"
+    font_family = "Maple Mono NF"
     font_scale = 1.0
-    font_weight = 500
+    font_weight = 400
     hover_highlight = true
     icon_color = "primary"
     layer = "top"
-    margin_edge = 0
-    margin_ends = 0
+    margin_edge = 4
+    margin_ends = 3
     margin_opposite_edge = 0
-    padding = 2
+    padding = 3
     panel_overlap = 1
     position = "top"
-    radius = 0
-    radius_bottom_left = 0
-    radius_bottom_right = 0
-    radius_top_left = 0
-    radius_top_right = 0
+    radius = 7
+    radius_bottom_left = 7
+    radius_bottom_right = 7
+    radius_top_left = 7
+    radius_top_right = 7
     reserve_space = true
-    scale = 0.949999988079071
+    scale = 1.0
     shadow = true
     show_on_workspace_switch = true
     show_tooltip = true
     smart_auto_hide = false
     start = [ "group:g1", "workspaces", "temp", "cpu", "ram", "taskbar", "active_window" ]
-    thickness = 28
-    widget_spacing = 1
+    thickness = 30
+    widget_spacing = 0
 
         [bar.bar_2.dead_zone]
         click_through = false
@@ -104,6 +105,7 @@ order = [ "default", "bar_2" ]
         members = [ "network", "bluetooth" ]
         opacity = 0.0
         padding = 6.0
+        widget_spacing = 6
 
         [[bar.bar_2.capsule_group]]
         accordion = false
@@ -112,9 +114,35 @@ order = [ "default", "bar_2" ]
         enabled = true
         fill = "surface"
         id = "g4"
-        members = [ "notifications", "clipboard" ]
+        members = [ "notifications", "clipboard", "color_picker" ]
         opacity = 0.0
         padding = 6.0
+        widget_spacing = 6
+
+        [[bar.bar_2.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface"
+        id = "g2"
+        members = [ "date", "clock", "weather" ]
+        opacity = 0.0
+        padding = 6.0
+        radius = 4.0
+        widget_spacing = 8
+
+        [[bar.bar_2.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface"
+        id = "g5"
+        members = [ "brightness" ]
+        opacity = 0.0
+        padding = 6.0
+        radius = 4.0
 
     [bar.default]
     auto_hide = false
@@ -312,7 +340,7 @@ item_spacing = 0
 launcher_custom_image = ""
 launcher_custom_image_colorize = false
 launcher_icon = "grid-dots"
-launcher_position = "end"
+launcher_position = "start"
 layer = "top"
 magnification = true
 magnification_scale = 1.4500000476837158
@@ -720,7 +748,7 @@ corner_radius_scale = 1.0
 date_format = "%A, %x"
 disable_mipmaps = false
 external_ip_enabled = true
-font_family = "ZedMono NF"
+font_family = "Maple Mono NF"
 input_borders = true
 launch_apps_as_systemd_services = false
 launch_apps_custom_command = ""
@@ -992,7 +1020,7 @@ swap_pct_activity_threshold = 20.0
 swap_pct_critical_threshold = 80.0
 
 [theme]
-builtin = "Gruvbox"
+builtin = "Catppuccin"
 community_palette = "Gruvbox Material Hard"
 custom_palette = "wallhaven-7j1o3v-rb"
 mode = "dark"
@@ -1005,7 +1033,7 @@ wallpaper_scheme = "m3-monochrome"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "btop", "cava", "gtk3", "gtk4", "luciole", "niri" ]
-    community_ids = [ "opencode", "discord", "micro", "zed", "whitesur-icons", "bat", "fzf", "herdr", "yazi" ]
+    community_ids = [ "opencode", "discord", "micro", "zed", "steam", "whitesur-icons", "bat", "fzf", "herdr", "yazi" ]
     enable_builtin_templates = true
     enable_community_templates = true
 
@@ -1052,6 +1080,12 @@ type = "audio_visualizer"
 [widget.bar]
 type = "ishan0121/wallpaper-deck:bar"
 
+[widget.battery]
+color = "primary"
+display_mode = "graphic"
+scale = 0.8500000000000001
+type = "battery"
+
 [widget.bluetooth]
 hide_when_adapter_off = false
 type = "bluetooth"
@@ -1073,6 +1107,10 @@ type = "clock"
 [widget.clock_icon]
 glyph = "clock-24"
 type = "custom_button"
+
+[widget.color_picker]
+glyph = "color-swatch"
+type = "color_picker"
 
 [widget.cpu]
 label_min_width = 1
@@ -1105,7 +1143,7 @@ type = "keyboard_layout"
 [widget.launcher]
 custom_image = "/usr/share/icons/arch-linux.svg"
 custom_image_colorize = true
-icon_color = "on_surface"
+icon_color = "tertiary"
 type = "launcher"
 
 [widget.lock_keys]
@@ -1194,6 +1232,9 @@ type = "volume"
 color = "on_surface"
 show_condition = true
 type = "weather"
+
+[widget.widget]
+type = "liamwh/emoji-picker:widget"
 
 [widget.workspaces]
 empty_color = "tertiary"
